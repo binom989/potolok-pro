@@ -60,3 +60,50 @@ document.getElementById("lead-form").addEventListener("submit", event => {
   const feedback = document.getElementById("form-feedback");
   feedback.textContent = "Форма готова. Перед публикацией подключите отправку заявок на вашу почту, в CRM или мессенджер.";
 });
+
+// Карусель портфолио: автоматическая смена каждые 3 секунды и ручной выбор миниатюры.
+const worksCarousel = document.getElementById("works-carousel");
+if (worksCarousel) {
+  const slides = [
+    { src: "assets/work-01.svg", alt: "Потолок с контурной подсветкой в гостиной", caption: "Гостиная · контурная подсветка" },
+    { src: "assets/work-02.svg", alt: "Матовый потолок в спальне", caption: "Спальня · матовая фактура" },
+    { src: "assets/work-03.svg", alt: "Потолок с несколькими световыми линиями", caption: "Кухня · световые линии" },
+    { src: "assets/work-04.svg", alt: "Подвесной потолок в офисном помещении", caption: "Офис · подвесная система" },
+    { src: "assets/work-05.svg", alt: "Современный потолок в просторной комнате", caption: "Гостиная · современное решение" }
+  ];
+  const mainImage = document.getElementById("work-main-image");
+  const caption = document.getElementById("work-main-caption");
+  const counter = document.getElementById("work-counter");
+  const thumbs = [...worksCarousel.querySelectorAll(".carousel-thumb")];
+  let current = 0;
+  let timer;
+  function showSlide(index) {
+    current = (index + slides.length) % slides.length;
+    const slide = slides[current];
+    mainImage.src = slide.src;
+    mainImage.alt = slide.alt;
+    caption.textContent = slide.caption;
+    counter.textContent = `${String(current + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
+    thumbs.forEach((thumb, i) => {
+      const active = i === current;
+      thumb.classList.toggle("is-active", active);
+      thumb.setAttribute("aria-pressed", String(active));
+    });
+  }
+  function restartTimer() {
+    window.clearInterval(timer);
+    timer = window.setInterval(() => showSlide(current + 1), 3000);
+  }
+  thumbs.forEach((thumb, i) => thumb.addEventListener("click", () => {
+    showSlide(i);
+    restartTimer();
+  }));
+  worksCarousel.addEventListener("mouseenter", () => window.clearInterval(timer));
+  worksCarousel.addEventListener("mouseleave", restartTimer);
+  worksCarousel.addEventListener("focusin", () => window.clearInterval(timer));
+  worksCarousel.addEventListener("focusout", event => {
+    if (!worksCarousel.contains(event.relatedTarget)) restartTimer();
+  });
+  showSlide(0);
+  restartTimer();
+}

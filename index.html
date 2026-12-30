@@ -147,9 +147,20 @@
           <p>Освещение, геометрия, фактура и аккуратные примыкания формируют впечатление от всего интерьера. Здесь будет размещено портфолио реальных выполненных объектов.</p>
           <a class="button button-outline" href="#contacts">Подобрать решение <span>↗</span></a>
         </div>
-        <div class="works-preview">
-          <div class="work-tile work-large"><div class="work-placeholder"><span>ФОТО ВАШЕГО ОБЪЕКТА</span></div><small>01 — ГОСТИНАЯ / СВЕТОВОЙ ПОТОЛОК</small></div>
-          <div class="work-tile work-small"><div class="work-placeholder"><span>ФОТО ВАШЕГО ОБЪЕКТА</span></div><small>02 — СПАЛЬНЯ / МАТОВАЯ ФАКТУРА</small></div>
+        <div class="works-carousel" id="works-carousel" aria-label="Примеры выполненных работ">
+          <figure class="carousel-main">
+            <img id="work-main-image" src="assets/work-01.svg" alt="Пример потолка с контурной подсветкой в гостиной">
+            <figcaption id="work-main-caption">Гостиная · контурная подсветка</figcaption>
+            <span class="carousel-counter" id="work-counter">01 / 05</span>
+          </figure>
+          <div class="carousel-thumbs" role="group" aria-label="Выбрать фотографию работы">
+            <button class="carousel-thumb is-active" type="button" data-slide="0" aria-label="Показать работу 1" aria-pressed="true"><img src="assets/work-01.svg" alt=""><span>01</span></button>
+            <button class="carousel-thumb" type="button" data-slide="1" aria-label="Показать работу 2" aria-pressed="false"><img src="assets/work-02.svg" alt=""><span>02</span></button>
+            <button class="carousel-thumb" type="button" data-slide="2" aria-label="Показать работу 3" aria-pressed="false"><img src="assets/work-03.svg" alt=""><span>03</span></button>
+            <button class="carousel-thumb" type="button" data-slide="3" aria-label="Показать работу 4" aria-pressed="false"><img src="assets/work-04.svg" alt=""><span>04</span></button>
+            <button class="carousel-thumb" type="button" data-slide="4" aria-label="Показать работу 5" aria-pressed="false"><img src="assets/work-05.svg" alt=""><span>05</span></button>
+          </div>
+          <p class="carousel-note">Сейчас показаны демонстрационные изображения. Замените их фотографиями своих объектов.</p>
         </div>
       </div>
     </section>
