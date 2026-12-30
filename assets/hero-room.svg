@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 900" role="img" aria-label="Современная гостиная с потолочной подсветкой">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6e3da"/><stop offset="1" stop-color="#b9c0b7"/></linearGradient>
+ <linearGradient id="ceiling" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8f7f1"/><stop offset="1" stop-color="#d9d8ce"/></linearGradient>
+ <linearGradient id="floor" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#877c6d"/><stop offset="1" stop-color="#c2b6a4"/></linearGradient>
+ <linearGradient id="sofa" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8b9489"/><stop offset="1" stop-color="#58665c"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="1100" height="900" fill="url(#wall)"/>
+<path d="M0 0H1100V245L0 340Z" fill="url(#ceiling)"/>
+<path d="M0 330L1100 235V760L0 900Z" fill="#d3d4ca"/>
+<path d="M0 750L1100 625V900H0Z" fill="url(#floor)"/>
+<!-- perimeter light and recessed ceiling -->
+<path d="M85 65L1015 30L1015 210L85 286Z" fill="#c7c9c0" opacity=".55"/>
+<path d="M105 79L995 48L995 188L105 258Z" fill="#f7f6ef"/>
+<path d="M105 79L995 48L995 188L105 258Z" fill="none" stroke="#fff" stroke-width="8"/>
+<path d="M105 79L995 48L995 188L105 258Z" fill="none" stroke="#fff" stroke-width="20" opacity=".55" filter="url(#glow)"/>
+<path d="M140 111L960 82" stroke="#d8d6ca" stroke-width="1"/>
+<g fill="#fff7d9"><ellipse cx="280" cy="105" rx="9" ry="5"/><ellipse cx="550" cy="96" rx="9" ry="5"/><ellipse cx="820" cy="86" rx="9" ry="5"/></g>
+<!-- window -->
+<path d="M720 275L1030 250V635L720 680Z" fill="#65766f"/>
+<path d="M744 292L1008 270V607L744 644Z" fill="#c7d3cc"/>
+<path d="M752 302L1000 282V596L752 633Z" fill="#dfe4dc"/>
+<path d="M875 292V620M750 466L1003 442" stroke="#f1eee4" stroke-width="13"/>
+<path d="M760 315L992 296" stroke="#fff" stroke-width="3" opacity=".7"/>
+<!-- wall panel -->
+<path d="M0 350L680 290V745L0 830Z" fill="#d8d7cd"/>
+<path d="M45 388L630 335V720L45 788Z" fill="#c7c8bd"/>
+<path d="M70 410L605 362V690L70 754Z" fill="#deddd4"/>
+<path d="M100 435L575 393" stroke="#f5f3eb" stroke-width="3" opacity=".6"/>
+<!-- art -->
+<rect x="245" y="405" width="205" height="155" transform="skewY(-5)" fill="#f1eee4" stroke="#8b8c80" stroke-width="7"/>
+<path d="M265 424L420 410V525L265 540Z" fill="#a7b2a5"/>
+<path d="M265 500L420 460V525L265 540Z" fill="#b78e68"/>
+<circle cx="355" cy="450" r="26" fill="#e5d8bc"/>
+<!-- console -->
+<path d="M105 680L620 626L620 688L105 754Z" fill="#756b5c"/>
+<path d="M105 754L620 688L605 765L120 831Z" fill="#4e5148"/>
+<path d="M140 755L154 753V835L140 837ZM560 700L574 698V773L560 775Z" fill="#343b35"/>
+<!-- sofa -->
+<path d="M190 605L665 560Q700 558 715 600L735 760L210 820L170 680Q160 630 190 605Z" fill="url(#sofa)"/>
+<path d="M195 610L420 585L438 742L210 770Z" fill="#a3aa9d"/>
+<path d="M445 583L660 565L690 720L455 745Z" fill="#7e897e"/>
+<path d="M210 770L735 710L760 795L225 870Z" fill="#46554a"/>
+<path d="M220 650L400 628" stroke="#d5d5c9" stroke-width="4" opacity=".6"/>
+<path d="M475 626L645 610" stroke="#c9cec4" stroke-width="4" opacity=".5"/>
+<!-- coffee table -->
+<path d="M410 755L770 715L890 765L520 820Z" fill="#9b8063"/>
+<path d="M520 820L890 765L880 786L515 844Z" fill="#5b5144"/>
+<path d="M550 835L560 835L548 890L538 891ZM850 785L860 784L870 845L860 847Z" fill="#49473f"/>
+<!-- plant -->
+<path d="M930 620L940 750" stroke="#766a55" stroke-width="5"/>
+<g fill="#657d68">
+ <ellipse cx="930" cy="590" rx="23" ry="66" transform="rotate(-30 930 590)"/>
+ <ellipse cx="966" cy="570" rx="21" ry="60" transform="rotate(25 966 570)"/>
+ <ellipse cx="900" cy="545" rx="18" ry="55" transform="rotate(-45 900 545)"/>
+ <ellipse cx="958" cy="520" rx="18" ry="50" transform="rotate(40 958 520)"/>
+</g>
+<path d="M908 738L968 730L960 810L916 816Z" fill="#8e7259"/>
+<path d="M0 880L1100 750" stroke="#d6c4a7" stroke-width="3" opacity=".25"/>
+</svg>
